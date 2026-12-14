@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  margin: 0;
+}
+
+.login > h2{
+  color: aliceblue;
+}
+
+.login,
+.chat {
+  max-width: 500px;
+  margin: 40px auto;
+  background: rgb(255, 198, 245);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+input {
+  padding: 8px;
+  font-size: 15px;
+}
+
+button {
+  padding: 8px 14px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.messages {
+  height: 350px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.msg {
+  margin-bottom: 8px;
+}
+
+.msg.mine {
+  text-align: right;
+}
+
+.time {
+  color: #999;
+  font-size: 12px;
+}
+
+
+.system {
+  font-style: italic;
+  color: #888;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.send {
+  display: flex;
+  gap: 8px;
+}
+
+.send input {
+  flex: 1;
+}
